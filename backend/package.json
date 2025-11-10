@@ -1,0 +1,20 @@
+{
+  "name": "backend",
+  "version": "2.0.0",
+  "description": "Math Alive AI Backend with N-View Support",
+  "main": "server_nview.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server_nview.js",
+    "dev": "node server_nview.js"
+  },
+  "keywords": ["ai", "education", "n-view"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
